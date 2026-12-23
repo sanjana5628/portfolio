@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sanjana Sivakumar's computer science portfolio">
+    <title>Sanjana Sivakumar | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="header" id="home">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="#home" class="logo">SS<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <button class="theme-toggle" id="themeToggle"
+                    type="button" aria-label="Switch to dark theme">
+                🌙
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero container">
+            <div class="hero-content">
+                <p class="eyebrow">COMPUTER SCIENCE STUDENT</p>
+
+               
+                    <h1>
+                        <span class="typing-text">Hi, I'm Sanjana.</span>
+                        <br>
+                        I create with <span>code.</span>
+                    </h1>
+
+
+                <p class="hero-description">
+                    I'm a B.Sc. Computer Science student who enjoys
+                    programming, exploring web technologies, and
+                    turning ideas into useful digital projects.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Work →
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        Contact Me
+                    </a>
+                </div>
+
+                <p class="hero-note">
+                    Learning today. Building for tomorrow.
+                </p>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-decoration"></div>
+                
+                <img src="./image/profile.jpeg"
+                     alt="Portrait of Sanjana Sivakumar"
+                     class="profile-photo">
+
+                <div class="floating-card">
+                    <span>💻</span> Always learning
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section container" id="about">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+
+            <div class="about-content">
+                <p>
+                    I'm pursuing a B.Sc. in Computer Science at
+                    KG College of Arts and Science, affiliated with
+                    Bharathiar University. I'm developing my
+                    programming skills and learning how to build
+                    practical software and interactive websites.
+                </p>
+
+                <p>
+                    I enjoy exploring new technologies, solving
+                    problems, and working on projects that help me
+                    turn classroom concepts into practical experience.
+                    My goal is to continue growing as a developer.
+                </p>
+            </div>
+
+            <div class="about-details">
+                <div class="detail-card">
+                    <span>🎓</span>
+                    <h3>Education</h3>
+                    <p>B.Sc. Computer Science</p>
+                </div>
+
+                <div class="detail-card">
+                    <span>💡</span>
+                    <h3>Interests</h3>
+                    <p>Programming & Web Development</p>
+                </div>
+
+                <div class="detail-card">
+                    <span>🚀</span>
+                    <h3>Currently</h3>
+                    <p>Learning and building projects</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>My <span>Skills</span></h2>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <span>☕</span>
+                        <h3>Java</h3>
+                        <p>Core programming and OOP</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <span>🌐</span>
+                        <h3>HTML & CSS</h3>
+                        <p>Web page structure and styling</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <span>⚡</span>
+                        <h3>JavaScript</h3>
+                        <p>Learning interactive web features</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <span>💻</span>
+                        <h3>C / C++</h3>
+                        <p>Programming fundamentals</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section container" id="projects">
+            <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+            <h2>My <span>Projects</span></h2>
+
+            <div class="project-filters" aria-label="Filter projects">
+                <button class="filter-btn active" type="button"
+                        data-filter="all" aria-pressed="true">All</button>
+                <button class="filter-btn" type="button"
+                        data-filter="java" aria-pressed="false">Java</button>
+                <button class="filter-btn" type="button"
+                        data-filter="c" aria-pressed="false">C / C++</button>
+                <button class="filter-btn" type="button"
+                        data-filter="web" aria-pressed="false">Web</button>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card reveal" data-category="java">
+                    <div class="project-visual project-visual-one">
+                        <span>🏥</span>
+                        <p>PERSONAL HEALTH RECORDS</p>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-type">JAVA · FILE HANDLING</p>
+                        <h3>Personal Health Record System</h3>
+                        <p>
+                            A menu-driven Java application for adding
+                            and viewing patient records using file handling.
+                        </p>
+                        <button class="details-btn" type="button"
+                                aria-expanded="false">
+                            More details <span>＋</span>
+                        </button>
+                        <div class="project-details" hidden>
+                            <p>
+                                Concepts: classes, objects, constructors,
+                                exception handling, and file operations.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="c">
+                    <div class="project-visual project-visual-two">
+                        <span>🔤</span>
+                        <p>STRING UTILITY TOOL</p>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-type">C · PROGRAMMING</p>
+                        <h3>String Utility Box</h3>
+                        <p>
+                            A C mini project created to practise string
+                            operations and programming fundamentals.
+                        </p>
+                        <button class="details-btn" type="button"
+                                aria-expanded="false">
+                            More details <span>＋</span>
+                        </button>
+                        <div class="project-details" hidden>
+                            <p>
+                                A beginner project demonstrating
+                                C programming and string manipulation.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="web">
+                    <div class="project-visual project-visual-three">
+                        <span>🎨</span>
+                        <p>PERSONAL WEBSITE</p>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-type">HTML · CSS · JAVASCRIPT</p>
+                        <h3>Interactive Portfolio</h3>
+                        <p>
+                            A responsive personal website showcasing
+                            my skills, projects, and learning journey.
+                        </p>
+                        <button class="details-btn" type="button"
+                                aria-expanded="false">
+                            More details <span>＋</span>
+                        </button>
+                        <div class="project-details" hidden>
+                            <p>
+                                Features include theme switching,
+                                project filters, responsive navigation,
+                                and contact form validation.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <p class="project-note">
+                Project cards describe work for your portfolio.
+                Add screenshots and live links when they are available.
+            </p>
+        </section>
+
+        <!-- Contact Section -->
+            
+            
+<section id="contact" class="contact-section">
+    <div class="contact-heading">
+        <p class="contact-label">LET'S CONNECT</p>
+        <h2>Get In <span>Touch</span></h2>
+        <div class="contact-underline"></div>
+        <p class="contact-description">
+            Have a question or want to connect? Feel free to reach out!
+        </p>
+    </div>
+
+    <div class="contact-list">
+
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sanjanasivakumar0506%40gmail.com" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <div class="contact-icon">@</div>
+            <div class="contact-info">
+                <span class="contact-type">EMAIL ME</span>
+                <p>sanjanasivakumar0506@gmail.com</p>
+            </div>
+            <span class="contact-arrow">↗</span>
+        </a>
+
+        <a href="tel:+918778905586" class="contact-item">
+            <div class="contact-icon">☎</div>
+            <div class="contact-info">
+                <span class="contact-type">CALL ME</span>
+                <p>+91 8778905586</p>
+            </div>
+            <span class="contact-arrow">↗</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/sanjana-sivakumar-729234414"
+           class="contact-item"
+           target="_blank"
+           rel="noopener noreferrer">
+            <div class="contact-icon linkedin-icon">in</div>
+            <div class="contact-info">
+                <span class="contact-type">CONNECT WITH ME</span>
+                <p>LinkedIn Profile</p>
+            </div>
+            <span class="contact-arrow">↗</span>
+        </a>
+
+    </div>
+</section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© <span id="currentYear"></span> Sanjana Sivakumar</p>
+            <a href="#home">Back to home ↑</a>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top"
+            type="button" aria-label="Back to top">
+        ↑
+    </button>
+
+</body>
+</html>
